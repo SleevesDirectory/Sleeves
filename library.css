@@ -53,10 +53,8 @@ display: none;
   flex-direction: row;
   gap: 12px;
   flex-wrap: wrap;
-}
 
-.artist-links {
-  font-size: 0.9rem;
+    font-size: 0.9rem;
   text-decoration: none;
 }
 
