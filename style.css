@@ -35,14 +35,10 @@ body{
   white-space: nowrap;
   text-align: center;
 }
-.nav {
+
+a {
   font-size: 18px;
   margin-bottom: 20px;
-}
-
-.nav a,
-.nav span {
-  text-decoration: none;
 color: var(--text-color);
   cursor: pointer;
 }
